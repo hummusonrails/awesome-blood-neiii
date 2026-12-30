@@ -737,6 +737,13 @@
       "description": "A headless 16-bit computer with 4,096 words of RAM that you can step one instruction at a time."
     },
     {
+      "name": "First Blood",
+      "category": "Programs",
+      "subcategory": "Demos & Examples",
+      "url": "https://github.com/hummusonrails/first-blood",
+      "description": "Interactive Arbitrum Sepolia feed-timing demo using the same Blood WebAssembly event matcher on both feeds, with replayable timings and a TypeScript benchmark."
+    },
+    {
       "name": "Fulcrum",
       "category": "Programs",
       "subcategory": "Demos & Examples",
